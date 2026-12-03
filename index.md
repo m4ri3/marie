@@ -4,5 +4,5 @@ intro: true
 ---
 
 {:refdef: style="text-align: center;"}
-![Marie]({{Marie}}/marie/assets/img/me2.png)
+![Marie]({{Marie}}/marie/assets/img/me3.png)
 {: refdef}
